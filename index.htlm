@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Portal</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#333;
+    }
+
+    header{
+      background:#2563eb;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    nav{
+      background:#1e40af;
+      padding:10px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      color:yellow;
+    }
+
+    .container{
+      width:90%;
+      max-width:1000px;
+      margin:30px auto;
+    }
+
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom:20px;
+    }
+
+    h2{
+      margin-bottom:15px;
+      color:#2563eb;
+    }
+
+    .profile{
+      display:flex;
+      align-items:center;
+      gap:20px;
+    }
+
+    .profile img{
+      width:120px;
+      height:120px;
+      border-radius:50%;
+      border:4px solid #2563eb;
+    }
+
+    ul{
+      margin-left:20px;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:10px;
+    }
+
+    table th,
+    table td{
+      border:1px solid #ccc;
+      padding:12px;
+      text-align:center;
+    }
+
+    table th{
+      background:#2563eb;
+      color:white;
+    }
+
+    button{
+      margin-top:15px;
+      padding:10px 20px;
+      background:#2563eb;
+      color:white;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#1e40af;
+    }
+
+    footer{
+      background:#111827;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:30px;
+    }
+
+    @media(max-width:768px){
+      .profile{
+        flex-direction:column;
+        text-align:center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Student Portal</h1>
+    <p>Welcome to the Student Dashboard</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Courses</a>
+    <a href="#">Marks</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="container">
+
+    <!-- Profile Section -->
+    <div class="card">
+      <h2>Student Profile</h2>
+
+      <div class="profile">
+        <img src="https://via.placeholder.com/120" alt="Student">
+
+        <div>
+          <p><strong>Name:</strong> Rahul Sharma</p>
+          <p><strong>Class:</strong> BCA 2nd Year</p>
+          <p><strong>Email:</strong> rahul@example.com</p>
+          <p><strong>City:</strong> Haryana</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Courses -->
+    <div class="card">
+      <h2>Courses</h2>
+
+      <ul>
+        <li>Web Development</li>
+        <li>Python Programming</li>
+        <li>Database Management</li>
+        <li>Java Programming</li>
+      </ul>
+    </div>
+
+    <!-- Marks Table -->
+    <div class="card">
+      <h2>Marks</h2>
+
+      <table>
+        <tr>
+          <th>Subject</th>
+          <th>Marks</th>
+        </tr>
+
+        <tr>
+          <td>HTML & CSS</td>
+          <td>88</td>
+        </tr>
+
+        <tr>
+          <td>JavaScript</td>
+          <td>82</td>
+        </tr>
+
+        <tr>
+          <td>Python</td>
+          <td>91</td>
+        </tr>
+
+        <tr>
+          <td>Database</td>
+          <td>79</td>
+        </tr>
+      </table>
+
+      <button onclick="showMessage()">
+        Check Result
+      </button>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Student Portal | Designed by You</p>
+  </footer>
+
+  <script>
+    function showMessage(){
+      alert("Congratulations! You passed all subjects.");
+    }
+  </script>
+
+</body>
+</html>
